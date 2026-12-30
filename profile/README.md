@@ -80,6 +80,12 @@ deploy/bin/fashion-planner init-env && deploy/bin/fashion-planner preflight stub
 deploy/bin/fashion-planner build && deploy/bin/fashion-planner stub
 ```
 
+## 생성 결과 예시
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kg-trend/.github/main/profile/execution-result.png" alt="Fashion Planner가 생성한 기획서와 신상품·착장 이미지" width="100%">
+</p>
+
 ---
 
 ## 고지

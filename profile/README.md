@@ -17,6 +17,14 @@ MD가 *"2027년 봄 발레코어에서 유행하는 핑크색 상의를 기획�
 
 ---
 
+## 생성 결과 예시
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kg-trend/.github/main/profile/execution-result.png" alt="Fashion Planner가 생성한 기획서와 신상품·착장 이미지" width="100%">
+</p>
+
+---
+
 ## 레포 구성
 
 모든 서비스는 독립 실행·테스트가 가능하며, [**`fashion-planner-orchestrator`**](https://github.com/kg-trend/fashion-planner-orchestrator)가 5개 레포를 Docker Compose와 JSON Schema 계약 게이트로 통합합니다.
@@ -79,14 +87,6 @@ cd fashion-planner-orchestrator
 deploy/bin/fashion-planner init-env && deploy/bin/fashion-planner preflight stub
 deploy/bin/fashion-planner build && deploy/bin/fashion-planner stub
 ```
-
-## 생성 결과 예시
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kg-trend/.github/main/profile/execution-result.png" alt="Fashion Planner가 생성한 기획서와 신상품·착장 이미지" width="100%">
-</p>
-
----
 
 ## 고지
 
